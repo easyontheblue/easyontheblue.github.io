@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://easyontheblue.github.io/sitemap.xml

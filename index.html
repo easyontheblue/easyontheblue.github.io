@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Paint Mixing Practice: Match the Color Card</title>
+<meta name="description" content="Wet paint, a palette knife and a color to match. Drag the paint around, watch how close you are, and get a hint about what to add next.">
+<link rel="canonical" href="https://easyontheblue.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Easy on the Blue">
+<meta property="og:title" content="Paint Mixing Practice: Match the Color Card">
+<meta property="og:description" content="Wet paint, a palette knife and a color to match. Drag the paint around, watch how close you are, and get a hint about what to add next.">
+<meta property="og:url" content="https://easyontheblue.github.io/">
+<meta property="og:image" content="https://easyontheblue.github.io/share/index.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f1ede4">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="pic/desk.webp" media="(min-width:901px)" fetchpriority="high"><link rel="preload" as="image" href="pic/desk-s.webp" media="(max-width:900px)" fetchpriority="high">
+<link rel="stylesheet" href="style.css?v=myct23hc">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://easyontheblue.github.io/#site","name":"Easy on the Blue","url":"https://easyontheblue.github.io/","inLanguage":"en"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<header class="top"><a class="brand" href="index.html" aria-current="page"><svg viewBox="0 0 34 30" aria-hidden="true"><path fill="#c98324" d="M2.5 17C1 10 6 3.5 13 3c6.5-.5 11 3 11 8.5S19 20 14.5 21.5 4 23 2.5 17Z"/><path fill="#1c49ad" d="M20 17.5c1.5-3.5 6-4.5 9-2.5s3.5 6.5 1 9-7 2.5-9 0-2-4-1-6.5Z"/></svg>Easy on the Blue</a>
+<nav class="wide" aria-label="Colors"><a href="what-colors-make-brown.html"><i style="--c:#72553c"></i>Brown</a><a href="what-colors-make-purple.html"><i style="--c:#512982"></i>Purple</a><a href="what-colors-make-green.html"><i style="--c:#32ad36"></i>Green</a><a href="what-colors-make-orange.html"><i style="--c:#fa7526"></i>Orange</a><a href="what-colors-make-pink.html"><i style="--c:#f58dd0"></i>Pink</a><a href="what-colors-make-black.html"><i style="--c:#323840"></i>Black</a></nav><details class="menu"><summary>Colors</summary><nav aria-label="Colors"><a href="index.html" aria-current="page">Match a color card</a><a href="what-colors-make-brown.html"><i style="--c:#72553c"></i>Brown</a><a href="what-colors-make-purple.html"><i style="--c:#512982"></i>Purple</a><a href="what-colors-make-green.html"><i style="--c:#32ad36"></i>Green</a><a href="what-colors-make-orange.html"><i style="--c:#fa7526"></i>Orange</a><a href="what-colors-make-pink.html"><i style="--c:#f58dd0"></i>Pink</a><a href="what-colors-make-black.html"><i style="--c:#323840"></i>Black</a></nav></details></header>
+<main id="main">
+<div class="desk" id="desk">
+  <div class="tubes" id="tubes" role="group" aria-label="Squeeze out more paint"><button type="button" data-n="red" aria-label="More red"><img src="pic/tube-red.webp" alt="" draggable="false" fetchpriority="low"><span>Red</span></button><button type="button" data-n="yellow" aria-label="More yellow"><img src="pic/tube-yellow.webp" alt="" draggable="false" fetchpriority="low"><span>Yellow</span></button><button type="button" data-n="blue" aria-label="More blue"><img src="pic/tube-blue.webp" alt="" draggable="false" fetchpriority="low"><span>Blue</span></button><button type="button" data-n="magenta" aria-label="More magenta"><img src="pic/tube-magenta.webp" alt="" draggable="false" fetchpriority="low"><span>Magenta</span></button><button type="button" data-n="cyan" aria-label="More cyan"><img src="pic/tube-cyan.webp" alt="" draggable="false" fetchpriority="low"><span>Cyan</span></button><button type="button" data-n="brown" aria-label="More brown"><img src="pic/tube-umber.webp" alt="" draggable="false" fetchpriority="low"><span>Brown</span></button><button type="button" data-n="white" aria-label="More white"><img src="pic/tube-white.webp" alt="" draggable="false" fetchpriority="low"><span>White</span></button><button type="button" data-n="black" aria-label="More black"><img src="pic/tube-black.webp" alt="" draggable="false" fetchpriority="low"><span>Black</span></button></div>
+  <div class="dish" id="dish"><picture><source media="(max-width:900px)" srcset="pic/dish-s.webp"><img class="plate" id="plate" src="pic/dish.webp" alt="" draggable="false" fetchpriority="high"></picture><canvas id="c" tabindex="0" role="application" aria-label="A dish of wet paint. Drag to mix. With a keyboard, the arrow keys move the knife."></canvas><picture><source media="(max-width:900px)" srcset="pic/knife-s.webp"><img class="knife" id="knife" src="pic/knife.webp" alt="" draggable="false"></picture></div>
+  <section class="sheet match">
+    <h1>Can you mix this color?</h1>
+    <p class="lead">Drag the knife through the paint until your half matches.</p>
+    <div class="chip" id="chip" role="img" aria-label="Color card: Pumpkin" style="--want:#fc7e24"><i></i><i class="mine" id="dab"></i></div>
+    <div class="tags"><b id="card">Pumpkin</b><b>Yours</b></div>
+    <output class="now" id="now" for="c"><span class="said"><b id="name">Nothing on the knife yet</b><span id="parts"></span><em id="say"></em></span></output>
+    <div class="do"><button type="button" id="next">Next card</button><button type="button" class="plain" id="clean">Wipe the knife</button><button type="button" class="plain" id="wipe">Start over</button><button type="button" class="plain" id="tell">Show the recipe</button></div><p class="recipe" id="recipe" role="status"></p>
+  </section>
+</div>
+<script type="application/json" id="mix">{"tubes":["red","yellow","blue","magenta","cyan","brown","white","black"],"cards":[{"name":"Pumpkin","css":"#fc7e24","parts":[["yellow",4],["red",1]]},{"name":"Grape","css":"#512982","parts":[["magenta",2],["blue",1]]},{"name":"New leaf","css":"#5ab72d","parts":[["yellow",5],["cyan",1]]},{"name":"Bubblegum","css":"#f58dd0","parts":[["white",4],["magenta",1]]},{"name":"Sky","css":"#74d9f3","parts":[["white",8],["cyan",1]]},{"name":"Chocolate","css":"#72553c","parts":[["yellow",4],["red",3],["blue",2]]},{"name":"Lavender","css":"#ab9ede","parts":[["white",10],["magenta",1],["blue",1]]},{"name":"Mustard","css":"#c5a421","parts":[["yellow",10],["brown",1]]},{"name":"Peach","css":"#ffb471","parts":[["white",10],["yellow",3],["red",1]]},{"name":"Pine","css":"#407247","parts":[["yellow",3],["blue",2]]},{"name":"Terracotta","css":"#b17348","parts":[["yellow",6],["red",4],["white",4],["blue",1]]},{"name":"Sage","css":"#909b6f","parts":[["white",12],["yellow",6],["blue",3],["red",1]]},{"name":"Teal","css":"#00ab8a","parts":[["cyan",4],["white",3],["yellow",1]]},{"name":"Dusty rose","css":"#cd8881","parts":[["white",20],["red",6],["blue",1]]},{"name":"Storm","css":"#657b94","parts":[["white",4],["blue",2],["brown",1]]}]}</script>
+<div class="page">
+<section>
+  <h2>Looking for one color?</h2>
+  <ul class="colors"><li><a href="what-colors-make-brown.html"><img src="pic/way-brown-three.webp" width="480" height="360" alt="Red, yellow, blue paint, mixed with a knife" loading="lazy"><b>Brown</b><span>Orange, plus a little blue</span></a></li><li><a href="what-colors-make-purple.html"><img src="pic/way-purple-mb.webp" width="480" height="360" alt="Magenta, blue paint, mixed with a knife" loading="lazy"><b>Purple</b><span>Blue, and the right red</span></a></li><li><a href="what-colors-make-green.html"><img src="pic/way-green-yc.webp" width="480" height="360" alt="Yellow, cyan paint, mixed with a knife" loading="lazy"><b>Green</b><span>Yellow, and more of it than you think</span></a></li><li><a href="what-colors-make-orange.html"><img src="pic/way-orange-yr.webp" width="480" height="360" alt="Yellow, red paint, mixed with a knife" loading="lazy"><b>Orange</b><span>Yellow first, then a little red</span></a></li><li><a href="what-colors-make-pink.html"><img src="pic/way-pink-mw.webp" width="480" height="360" alt="Magenta, white paint, mixed with a knife" loading="lazy"><b>Pink</b><span>White, and whichever red you like</span></a></li><li><a href="what-colors-make-black.html"><img src="pic/way-black-bu.webp" width="480" height="360" alt="Blue, brown paint, mixed with a knife" loading="lazy"><b>Black</b><span>Two dark opposites</span></a></li></ul>
+</section>
+<section>
+  <h2>Three habits that save a mix</h2>
+  <ol class="habits">
+    <li><b>Light first, dark by the speck</b><span>Start with white or yellow and creep up on the color. Blue most of all: one dab too many and you’ll need a whole tube of yellow to get back.</span></li>
+    <li><b>Two paints beat three</b><span>Put red, yellow and blue in one pile and it heads for mud <a href="#s1">[1]</a>. Lovely if you want brown. A nuisance if you don’t.</span></li>
+    <li><b>Wipe the knife</b><span>Whatever’s on it goes into the next pile. Wipe it on a paper towel before you pick up a new color <a href="#s2">[2]</a>.</span></li>
+  </ol>
+</section>
+<section>
+  <h2>Every card and its recipe</h2>
+  <p>Don’t look if you’re still playing.</p>
+  <details class="cheat"><summary>Show all fifteen</summary><ul class="kinds cards"><li><img src="pic/dab/4y1r.webp" width="260" height="200" alt="" loading="lazy" style="--c:#fc7e24"><span><b>Pumpkin</b>4 yellow, 1 red</span></li><li><img src="pic/dab/2m1b.webp" width="260" height="200" alt="" loading="lazy" style="--c:#512982"><span><b>Grape</b>2 magenta, 1 blue</span></li><li><img src="pic/dab/5y1c.webp" width="260" height="200" alt="" loading="lazy" style="--c:#5ab72d"><span><b>New leaf</b>5 yellow, 1 cyan</span></li><li><img src="pic/dab/4w1m.webp" width="260" height="200" alt="" loading="lazy" style="--c:#f58dd0"><span><b>Bubblegum</b>4 white, 1 magenta</span></li><li><img src="pic/dab/8w1c.webp" width="260" height="200" alt="" loading="lazy" style="--c:#74d9f3"><span><b>Sky</b>8 white, 1 cyan</span></li><li><img src="pic/dab/4y3r2b.webp" width="260" height="200" alt="" loading="lazy" style="--c:#72553c"><span><b>Chocolate</b>4 yellow, 3 red, 2 blue</span></li><li><img src="pic/dab/10w1m1b.webp" width="260" height="200" alt="" loading="lazy" style="--c:#ab9ede"><span><b>Lavender</b>10 white, 1 magenta, 1 blue</span></li><li><img src="pic/dab/10y1u.webp" width="260" height="200" alt="" loading="lazy" style="--c:#c5a421"><span><b>Mustard</b>10 yellow, 1 brown</span></li><li><img src="pic/dab/10w3y1r.webp" width="260" height="200" alt="" loading="lazy" style="--c:#ffb471"><span><b>Peach</b>10 white, 3 yellow, 1 red</span></li><li><img src="pic/dab/3y2b.webp" width="260" height="200" alt="" loading="lazy" style="--c:#407247"><span><b>Pine</b>3 yellow, 2 blue</span></li><li><img src="pic/dab/6y4r4w1b.webp" width="260" height="200" alt="" loading="lazy" style="--c:#b17348"><span><b>Terracotta</b>6 yellow, 4 red, 4 white, 1 blue</span></li><li><img src="pic/dab/12w6y3b1r.webp" width="260" height="200" alt="" loading="lazy" style="--c:#909b6f"><span><b>Sage</b>12 white, 6 yellow, 3 blue, 1 red</span></li><li><img src="pic/dab/4c3w1y.webp" width="260" height="200" alt="" loading="lazy" style="--c:#00ab8a"><span><b>Teal</b>4 cyan, 3 white, 1 yellow</span></li><li><img src="pic/dab/20w6r1b.webp" width="260" height="200" alt="" loading="lazy" style="--c:#cd8881"><span><b>Dusty rose</b>20 white, 6 red, 1 blue</span></li><li><img src="pic/dab/4w2b1u.webp" width="260" height="200" alt="" loading="lazy" style="--c:#657b94"><span><b>Storm</b>4 white, 2 blue, 1 brown</span></li></ul></details>
+</section>
+<section class="src">
+  <h2>Where this comes from</h2>
+  <p><b>The paint on this page.</b> We set how strongly each color absorbs and scatters light, then work out every mixture with the Kubelka–Munk equations. Tubes with the same name differ by brand, so test a dab before you mix a lot.</p>
+  <p><b>The score.</b> It measures how different the two halves look to the eye, using a color space called OKLab. The hint tries a bit of every tube and names the one that would get you closest.</p>
+  <ol class="refs"><li id="s1"><a href="https://drawpaintacademy.com/how-to-mix-green/">Draw Paint Academy, How to Mix Vivid Greens</a></li><li id="s2"><a href="https://www.wikihow.com/Make-Purple-Paint">wikiHow, How to Make Purple Paint</a></li></ol>
+  <p class="small">Sources checked December 31, 2026.</p>
+</section>
+</div>
+</main>
+<footer class="foot">
+<nav aria-label="All pages"><a href="index.html" aria-current="page">Home</a><a href="what-colors-make-brown.html">Brown</a><a href="what-colors-make-purple.html">Purple</a><a href="what-colors-make-green.html">Green</a><a href="what-colors-make-orange.html">Orange</a><a href="what-colors-make-pink.html">Pink</a><a href="what-colors-make-black.html">Black</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a></nav>
+</footer>
+<script src="js/mix.js?v=myct23hc" defer></script>
+<script src="js/stats.js?v=myct23hc" defer></script>
+</body>
+</html>
