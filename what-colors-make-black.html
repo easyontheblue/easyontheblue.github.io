@@ -18,7 +18,7 @@
 <meta name="theme-color" content="#f1ede4">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="preload" as="image" href="pic/desk.webp" media="(min-width:901px)" fetchpriority="high"><link rel="preload" as="image" href="pic/desk-s.webp" media="(max-width:900px)" fetchpriority="high">
-<link rel="stylesheet" href="style.css?v=mycunotp">
+<link rel="stylesheet" href="style.css?v=myec3fy9">
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["WebPage","LearningResource"],"name":"What Colors Make Black? Four Mixes, No Black Paint","url":"https://easyontheblue.github.io/what-colors-make-black.html","description":"Blue and brown make black. So do red and green, blue and orange, or red, yellow and blue. Mix each one, then add white to see which way it leans.","learningResourceType":"Tutorial","isAccessibleForFree":true,"inLanguage":"en","image":"https://easyontheblue.github.io/share/black.jpg","isPartOf":{"@id":"https://easyontheblue.github.io/#site"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Easy on the Blue","item":"https://easyontheblue.github.io/"},{"@type":"ListItem","position":2,"name":"Black","item":"https://easyontheblue.github.io/what-colors-make-black.html"}]}]}</script>
 </head>
 <body>
@@ -31,13 +31,13 @@
   <div class="dish" id="dish"><picture><source media="(max-width:900px)" srcset="pic/dish-s.webp"><img class="plate" id="plate" src="pic/dish.webp" alt="" draggable="false" fetchpriority="high"></picture><canvas id="c" tabindex="0" role="application" aria-label="A dish of wet paint. Drag to mix. With a keyboard, the arrow keys move the knife."></canvas><picture><source media="(max-width:900px)" srcset="pic/knife-s.webp"><img class="knife" id="knife" src="pic/knife.webp" alt="" draggable="false"></picture></div>
   <section class="sheet">
     <h1>What colors make black?</h1>
-    <p class="lead">Drag the knife through the paint.</p>
+    <p class="lead">Blue and dark brown make black. Drag the knife to mix them.</p>
     <output class="now" id="now" for="c"><span class="dab" id="dab"></span><span class="said"><b id="name">Nothing on the knife yet</b><span id="parts"></span><em id="say"></em></span></output>
     <fieldset class="ways"><legend>Start with</legend><div id="ways"><label><input type="radio" name="way" value="bu" checked><i><u style="--c:#003ba9"></u><u style="--c:#51392e"></u></i><span>Blue, brown</span></label><label><input type="radio" name="way" value="rg"><i><u style="--c:#008136"></u><u style="--c:#ea3426"></u></i><span>Red, green</span></label><label><input type="radio" name="way" value="ob"><i><u style="--c:#003ba9"></u><u style="--c:#ff8300"></u></i><span>Blue, orange</span></label><label><input type="radio" name="way" value="ryb"><i><u style="--c:#003ba9"></u><u style="--c:#ea3426"></u><u style="--c:#ffe100"></u></i><span>Red, yellow, blue</span></label></div></fieldset>
     <div class="do"><button type="button" id="show">Mix it for me</button><button type="button" class="plain" id="wipe">Start over</button></div>
   </section>
 </div>
-<script type="application/json" id="mix">{"id":"black","tubes":["blue","brown","red","green","orange","yellow","magenta","white"],"aim":{"blue":1,"brown":1},"good":["black"],"done":"That’s black. Add white to see which way it leans.","notes":{"gray":"Too much of the light color. Add blue or brown."},"ways":[{"id":"bu","label":"Blue, brown","say":"The easy one. Equal parts.","piles":[["blue",0.3,0.64,0.27,2,"012"],["brown",0.29,0.26,0.27,2,"012"]]},{"id":"rg","label":"Red, green","say":"Equal parts, or a touch more green.","piles":[["green",0.3,0.64,0.28,2.3,"012"],["red",0.29,0.26,0.28,2,"012"]]},{"id":"ob","label":"Blue, orange","say":"Two blues to one orange.","piles":[["blue",0.3,0.64,0.29,2.4,"012"],["orange",0.29,0.26,0.25,1.6,"012"]]},{"id":"ryb","label":"Red, yellow, blue","say":"Mostly blue, then red, then yellow.","piles":[["blue",0.34,0.66,0.3,2.5,"012"],["red",0.24,0.3,0.27,1.9,"012"],["yellow",0.58,0.8,0.23,1.5,"02"]]}]}</script>
+<script type="application/json" id="mix">{"id":"black","tubes":["blue","brown","red","green","orange","yellow","magenta","white"],"aim":{"blue":1,"brown":1},"good":["black"],"done":"That’s black. Add white to see which way it leans.","notes":{"gray":"Too much of the light color. Add blue or brown.","green":"Too green. Add red."},"ways":[{"id":"bu","label":"Blue, brown","say":"The easy one. Equal parts.","piles":[["blue",0.3,0.64,0.27,2,"012"],["brown",0.29,0.26,0.27,2,"012"]]},{"id":"rg","label":"Red, green","say":"Equal parts, or a touch more green.","piles":[["green",0.3,0.64,0.28,2.3,"012"],["red",0.29,0.26,0.28,2,"012"]]},{"id":"ob","label":"Blue, orange","say":"Two blues to one orange.","piles":[["blue",0.3,0.64,0.29,2.4,"012"],["orange",0.29,0.26,0.25,1.6,"012"]]},{"id":"ryb","label":"Red, yellow, blue","say":"Mostly blue, then red, then yellow.","piles":[["blue",0.34,0.66,0.3,2.5,"012"],["red",0.24,0.3,0.27,1.9,"012"],["yellow",0.58,0.8,0.23,1.5,"02"]]}]}</script>
 <div class="page">
 <section>
   <h2>Four ways without a black tube</h2>
@@ -55,7 +55,7 @@
       <dl class="fix"><div><dt>Too brown</dt><dd>Add blue, the darkest you have <a href="#s1">[1]</a>.</dd></div><div><dt>Too blue</dt><dd>Add brown, or orange if that’s what you’re using.</dd></div><div><dt>Too green</dt><dd>Add red.</dd></div><div><dt>Too purple</dt><dd>Add a little yellow.</dd></div><div><dt>Dark gray</dt><dd>There’s too much of a light color in it. Yellow, orange and white all lift it.</dd></div></dl></div>
   <div><h2>Will it be as dark as a tube?</h2>
     <p>Usually not quite. Mixed blacks rarely come out exact, but they have more character than pure black <a href="#s1">[1]</a>. In our model none of the four gets as dark as the tube, and blue with brown gets closest.</p>
-    <p>That can be a good thing. A blue-black sits well in a night sky, and a brownish one belongs in wood or hair.</p></div>
+    <p>That can be a good thing. A blue-black sits well in a night sky. For wood or hair, use four browns to one blue and it comes out brownish.</p></div>
 </section>
 <section class="src">
   <h2>Where this comes from</h2>
@@ -70,7 +70,7 @@
 <h2>Mix another color</h2><ul class="nexts"><li><a href="what-colors-make-brown.html"><img src="pic/dab/4y3r2b.webp" width="260" height="200" alt="" loading="lazy" style="--c:#72553c"><b>Brown</b></a></li><li><a href="what-colors-make-purple.html"><img src="pic/dab/2m1b.webp" width="260" height="200" alt="" loading="lazy" style="--c:#512982"><b>Purple</b></a></li><li><a href="what-colors-make-green.html"><img src="pic/dab/3y1c.webp" width="260" height="200" alt="" loading="lazy" style="--c:#32ad36"><b>Green</b></a></li><li><a href="what-colors-make-orange.html"><img src="pic/dab/3y1r.webp" width="260" height="200" alt="" loading="lazy" style="--c:#fa7526"><b>Orange</b></a></li><li><a href="what-colors-make-pink.html"><img src="pic/dab/1m4w.webp" width="260" height="200" alt="" loading="lazy" style="--c:#f58dd0"><b>Pink</b></a></li></ul>
 <nav aria-label="All pages"><a href="index.html">Home</a><a href="what-colors-make-brown.html">Brown</a><a href="what-colors-make-purple.html">Purple</a><a href="what-colors-make-green.html">Green</a><a href="what-colors-make-orange.html">Orange</a><a href="what-colors-make-pink.html">Pink</a><a href="what-colors-make-black.html" aria-current="page">Black</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy</a></nav>
 </footer>
-<script src="js/mix.js?v=mycunotp" defer></script>
-<script src="js/stats.js?v=mycunotp" defer></script>
+<script src="js/mix.js?v=myec3fy9" defer></script>
+<script src="js/stats.js?v=myec3fy9" defer></script>
 </body>
 </html>
